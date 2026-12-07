@@ -23,7 +23,7 @@ Site internet de l'association **Mrun** (trail running & course nature).
 ├── utv26-sw.js                               # Service worker de UTV26.html (lecture hors réseau)
 ├── tools/utv26/                              # Sources et générateur de UTV26.html (voir son README)
 ├── chantier/                                 # Outil privé (non listé) — documents de chantier, en test
-├── public/                                   # Photos (dossier par course : 2026GRV, 2026MMB, 2026RunInLyon, 2026VeniVici…)
+├── public/                                   # Photos (dossier par course : 2026GRV, 2026MMB, 2026RunInLyon, 2026VeniVici, 2026SainteLyon…)
 └── assets/
     ├── css/style.css                         # Feuille de style du site
     ├── css/plan.css                          # Feuille de style de la page plan

@@ -33,8 +33,8 @@
     </div>
   </header>
 
-  <!-- Photo de couverture à venir : sans --hero-img, style.css affiche le visuel par défaut -->
-  <section class="article-hero">
+  <!-- Chemin absolu volontaire : le var() est consommé dans style.css, les URL relatives y seraient résolues depuis /assets/css/ -->
+  <section class="article-hero" style="--hero-img: url('/public/2026SainteLyon/halle-tony-garnier.jpeg');">
     <div class="container">
       <div class="article-meta">
         <span>Communiqué officiel</span>
@@ -85,6 +85,23 @@
 
       <p>Côté météo, la nuit ne pouvait pas être meilleure pour une SaintéLyon&nbsp;: <strong>du froid, mais ni vent ni précipitations</strong>, et des chemins plutôt secs.</p>
 
+      <div class="video-row">
+        <div class="media-video media-video--vertical">
+          <img src="../public/2026SainteLyon/depart-soucieu.jpeg" alt="La foule des coureurs, frontales et dossards SaintéLyon, massée de nuit dans une rue de Soucieu-en-Jarrest, face à l'arche de départ éclairée" loading="lazy" style="display: block; width: 100%;" />
+        </div>
+        <div class="media-video media-video--vertical">
+          <video
+            controls
+            preload="metadata"
+            playsinline
+            poster="../public/2026SainteLyon/depart-soucieu-poster.jpeg">
+            <source src="../public/2026SainteLyon/depart-soucieu.mp4" type="video/mp4" />
+            Votre navigateur ne prend pas en charge la lecture vidéo.
+          </video>
+        </div>
+      </div>
+      <p style="color: var(--color-muted); font-style: italic; font-size: 0.9rem; text-align: center; margin-top: -12px;">Soucieu-en-Jarrest, samedi soir&nbsp;: les coureurs de la SaintéSprint massés devant l'arche de départ.</p>
+
       <hr class="divider" />
 
       <h2><span class="emoji">⚡</span> Mathilde BAUDELOCQ — 2 h 01, une première</h2>
@@ -93,6 +110,12 @@
       <h3>L'appréhension</h3>
 
       <p>Pour Mathilde, c'est la deuxième fois sur la SaintéSprint. La première année, elle y avait découvert un format rapide. Trop rapide pour elle, juge-t-elle. Alors elle y retourne avec une appréhension, malgré le bon travail de vitesse accumulé depuis l'UTV.</p>
+
+      <div class="media-grid" style="grid-template-columns: minmax(0, 420px); justify-content: center;">
+        <figure>
+          <img src="../public/2026SainteLyon/mathilde-frontale.jpeg" alt="Mathilde Baudelocq de profil, frontale sur la tête, tour de cou bleu et gants, un gobelet à la main, dans un gymnase" loading="lazy" />
+        </figure>
+      </div>
 
       <h3>Rapide, mais sous contrôle</h3>
 
@@ -120,6 +143,15 @@
           <li><span>Classement féminin</span><span>17ᵉ / 1 240</span></li>
           <li><span>Catégorie M0 F</span><span>1ʳᵉ / 178</span></li>
         </ul>
+      </div>
+
+      <div class="media-grid media-grid--2">
+        <figure>
+          <img src="../public/2026SainteLyon/mathilde-medaille.jpeg" alt="Mathilde Baudelocq, frontale sur la tête, tout sourire, montre sa médaille de finisher dans la Halle Tony Garnier" loading="lazy" />
+        </figure>
+        <figure>
+          <img src="../public/2026SainteLyon/mathilde-classement.jpeg" alt="Mathilde Baudelocq devant le panneau SaintéSprint 25 km, 470 m D+, affichant son classement" loading="lazy" />
+        </figure>
       </div>
 
       <div class="president-quote" style="--color-sun: var(--m-magenta); --color-sun-soft: var(--m-magenta);">
@@ -155,7 +187,18 @@
 
       <p>Puis vient la descente vers Lyon. La ville apparaît, se rapproche, et voilà les coureurs face au musée des Confluences. Les jambes sont raides, mais les sensations ne sont pas mauvaises.</p>
 
+      <figure class="media-figure">
+        <img src="../public/2026SainteLyon/arche-arrivee.jpeg" alt="L'arche d'arrivée de la SaintéLyon, écrans violets, sous la charpente métallique de la Halle Tony Garnier" loading="lazy" />
+        <figcaption>L'arche d'arrivée, sous la charpente de la Halle Tony Garnier.</figcaption>
+      </figure>
+
       <p>Il passe la ligne en <strong>2&nbsp;h&nbsp;45'15"</strong>. L'objectif des 3 heures est largement atteint, et le chrono d'il y a trois ans, 3&nbsp;h&nbsp;10, amélioré de 25 minutes. <strong>998ᵉ au scratch</strong>, <strong>79ᵉ de sa catégorie</strong>. Sur la ligne, Mathilde l'attend, arrivée 43 minutes plus tôt.</p>
+
+      <div class="media-grid" style="grid-template-columns: minmax(0, 420px); justify-content: center;">
+        <figure>
+          <img src="../public/2026SainteLyon/selfie-mathilde-mathieu.jpeg" alt="Selfie de Mathieu Maurage et Mathilde Baudelocq assis au sol dans la Halle Tony Garnier, frontales sur la tête et médailles de finisher autour du cou" loading="lazy" />
+        </figure>
+      </div>
 
       <div class="results-card" style="--color-sun: var(--m-bleu); border-left-color: var(--m-bleu);">
         <h4 style="color: var(--m-bleu);">Résultats — Mathieu Maurage</h4>
