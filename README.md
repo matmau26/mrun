@@ -16,7 +16,8 @@ Site internet de l'association **Mrun** (trail running & course nature).
 │   ├── 2026-10-run-in-lyon.html              # Communiqué semi-marathon Run In Lyon
 │   ├── 2026-10-allentrail.html               # Communiqué All'enTrail (Allan)
 │   ├── 2026-10-malatarun-trail-de-la-raye.html # Communiqué week-end Malata'Run & Trail de la Raye
-│   └── 2026-11-veni-vici.html                # Communiqué VENI VICI (Uzès → Nîmes)
+│   ├── 2026-11-veni-vici.html                # Communiqué VENI VICI (Uzès → Nîmes)
+│   └── 2026-11-saintelyon.html               # Communiqué SaintéLyon — SaintéSprint (Mathilde & Mathieu)
 ├── matmau.html                               # Page privée (non listée) — plan SaintéSprint
 ├── UTV26.html                                # Page privée (non listée) — plan de course UTV 84K (généré)
 ├── utv26-sw.js                               # Service worker de UTV26.html (lecture hors réseau)
